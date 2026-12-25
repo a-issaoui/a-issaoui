@@ -9,7 +9,7 @@ database cluster it runs on. 8+ years of software engineering across backend
 systems, SaaS platforms, and infrastructure tools — now focused on AI systems and backend
 infrastructure.
 
-📍 Tunisia · Open to Remote (US / Global) · 📧 a.issaoui@aol.co.uk
+📍 Tunisia · Open to Remote (US / Global) · 📧 a.hamid.issaoui@gmail.com
 
 ---
 
@@ -82,6 +82,6 @@ Production platforms delivered through **M3Soft** (architecture · backend · fr
 
 ### 📫 Reach me
 
-- 📧 **a.issaoui@aol.co.uk**
+- 📧 **a.hamid.issaoui@gmail.com**
 - 💼 [linkedin.com/in/abdel-issaoui](https://www.linkedin.com/in/abdel-issaoui)
 - 🔗 [github.com/a-issaoui](https://github.com/a-issaoui)
